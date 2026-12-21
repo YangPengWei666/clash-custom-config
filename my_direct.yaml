@@ -14,3 +14,5 @@ payload:
   - IP-CIDR,213.189.53.91/32,no-resolve
   # ---- DeepSeek (国内服务直连：网页版插件/API/platform，SUFFIX 覆盖所有子域) ----
   - DOMAIN-SUFFIX,deepseek.com
+  # ---- 摄影资源馆（服务器境外 IP 被 GEOIP 判代理，防火墙拦机房 IP，须家宽直连）----
+  - DOMAIN-SUFFIX,sheyingzyg.com
